@@ -624,7 +624,7 @@
 
 <h3><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;"><u>Database Framework Setup instructions</u></span></h3>
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15928/2016-08-18_095107.jpg" width="" /></p>
+<p><img alt="" height="" src="https://github.com/dasun-h/backend_testing_v1/blob/master/target/Full%20Structure%20of%20the%20Framework.jpg" width="" /></p>
 
 <h3><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;"><u>Create a Repository in github to maintain your db-framework code</u></span></h3>
 
