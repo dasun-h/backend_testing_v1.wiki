@@ -630,15 +630,15 @@
 
 ![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Create%20a%20Repository%20in%20github%20to%20maintain%20your%20db-framework%20code-1.jpg)
 
-![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Create%20a%20Repository%20in%20github%20to%20maintain%20your%20db-framework%20code-2.jpg)
-
 ![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Create%20a%20Repository%20in%20github%20to%20maintain%20your%20db-framework%20code-3.jpg)
+
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Create%20a%20Repository%20in%20github%20to%20maintain%20your%20db-framework%20code-5.jpg)
 
 <h3><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;"><u>Import another github repository to your repository:</u></span></h3>
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15932/2016-08-18_100346.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Import%20another%20github%20repository%20to%20your%20repository.jpg)
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15933/2016-08-18_100423.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Import%20another%20github%20repository%20to%20your%20repository-2.jpg)
 
 <h3><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;"><u>Configure your local github repository</u></span></h3>
 
