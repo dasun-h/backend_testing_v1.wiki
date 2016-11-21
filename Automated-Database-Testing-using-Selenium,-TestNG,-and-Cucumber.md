@@ -730,32 +730,32 @@
 
 <h3><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;"><u>Start to Configure Your Job</u></span></h3>
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15946/2016-08-18_111551.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Start%20to%20Configure%20Your%20Job-1.jpg)
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15947/2016-08-18_112603.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Start%20to%20Configure%20Your%20Job-2.jpg)
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15948/2016-08-18_112725.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Start%20to%20Configure%20Your%20Job-3.jpg)
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15949/2016-08-18_112846.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Start%20to%20Configure%20Your%20Job-4.jpg)
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15950/2016-08-18_112954.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Start%20to%20Configure%20Your%20Job-5.jpg)
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15951/2016-08-18_113019.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Start%20to%20Configure%20Your%20Job-6.jpg)
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15952/2016-08-18_113040.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Start%20to%20Configure%20Your%20Job-7.jpg)
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15953/2016-08-18_113054.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Start%20to%20Configure%20Your%20Job-8.jpg)
 
 <h3><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;"><u>Cucumber-JVM report Feature</u></span></h3>
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15966/2016-08-18_114501.jpg" width="1350" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Start%20to%20Configure%20Your%20Job-9.jpg)
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15967/2016-08-18_114539.jpg" width="1350" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Cucumber-JVM%20report%20Feature-1.jpg)
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15968/2016-08-18_114603.jpg" width="1350" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Cucumber-JVM%20report%20Feature-2.jpg)
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15969/2016-08-18_114632.jpg" width="1350" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Cucumber-JVM%20report%20Feature-3.jpg)
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15970/2016-08-18_114647.jpg" width="1350" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Cucumber-JVM%20report%20Feature-4.jpg)
 
 <p>&nbsp;</p>
