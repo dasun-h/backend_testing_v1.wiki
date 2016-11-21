@@ -39,58 +39,59 @@ Test automation tool selection is one of the most important steps before startin
 There are many things to consider while selecting the automation tool. Below listed questions are most important aspects to consider while selecting the test automation tool.
 Ask the following questions whenever you are in a situation to select the automation tool for your organization:
 
-### A. What is the Budget of your organization for automation tool?
+### 4.1. What is the Budget of your organization for automation tool?
 
 The most important thing to consider while selecting the automation tool. Why look for QTP/UFT and research on it when you cannot purchase the license? The QTP tool costs around $8000 (Approx.). If your organization can purchase the license and you are confirmed, then you should download the trial and make a pivot automation project on it to test its feature. Otherwise, you should not spend time researching on it. 
 
-### B. What is the actual Price of the tool?
+### 4.2. What is the actual Price of the tool?
 
 Next is the price of automation tool. There is not only a license price, but also the price of add-ons (if needed), the support fee, the training fee and upgrade fee. Let’s talk about the license first. 
 
-### a). There are following types of licenses.
+#### 4.2.1. There are following types of licenses.
 
-### i. Node-Locked User License.
+##### 4.2.1.1. Node-Locked User License.
+
 The Node-locked User license will support test automation tool to use on a single physical computer in your company network. You can only run one instance of the tool on the licensed computer at a time. This license is usually bound to machine’s host name.
 
-### ii. Concurrent Floating User License
+##### 4.2.1.2. Concurrent Floating User License
 
 A floating user license can be shared between different machines, but can only be used by one 	machine at a time. It is not bound to machine name or anything, instead it uses a license manager (installed on a server) to manage the same license across different machines. Basically, with Node-Locked license, you don’t have the liberty to install the tool on one machine, uninstall it and then install it again on any other machine. But with Floating user license, you are allowed to do that.
 
-### iii. Run Time License
+##### 4.2.1.3. Run Time License
 
 The above mentioned two types of licenses are usually bought to “develop” the scripts. So these are “development” Licenses. To execute the scripts on different machines, you need to have the “execution” or “Runtime” license for each machine.
 
-### Example: 
+##### Example: 
 
-For example, if a tester needs to develop and execute test cases on the same machine, then one 	development license is enough. But if he needs to develop on one machine and execute the test cases on three different virtual or 	physical machines, he needs to buy one “development” license and three runtime licenses. Some vendors offer free run time licenses (Like Coded UI) and some offer with a price (like Test 	Complete, Ranorex etc.). So it all depends on vendor to vendor.
+if a tester needs to develop and execute test cases on the same machine, then one 	development license is enough. But if he needs to develop on one machine and execute the test cases on three different virtual or 	physical machines, he needs to buy one “development” license and three runtime licenses. Some vendors offer free run time licenses (Like Coded UI) and some offer with a price (like Test 	Complete, Ranorex etc.). So it all depends on vendor to vendor.
 
-### iv. Open Source License
+##### 4.2.1.4. Open Source License
 
 It is your company’s choice to go for a commercial tool and pay a cost or go for any open source tool. Commercial tools are expensive, but they offer great support and are easy to use with lots of training 	material provided. Commercial tools are usually “one tool for all needs”. Open source tools are free, but are generally harder to learn. There is little official support, but you can find solutions by visiting different forums. Open source solutions are normally for specific needs.
 
-### b) Support, Upgrade and Training Fee:
+#### 4.2.2. Support, Upgrade and Training Fee:
 
 For support, training and an upgrade fee, you may need to call the company representative. Some companies offer special discounts on bulk purchase of licenses, so sometimes this information is not clearly mentioned on websites. You will get the information through call or emails only.
 
-### C. Does the tool support the Operating System/Browser or Device in which your application runs?
+### 4.3. Does the tool support the Operating System/Browser or Device in which your application runs?
 
 This question is normally dependent on the type of application you are using.
 
-### a). If Desktop Based:
+#### 4.3.1. If Desktop Based:
 
 If you are working on a desktop application, you should outline that on how many operating systems you want to test that application.
 
 Example:  Application under test is a desktop based one and requirement is to test it on windows 7 and windows 8.1. Therefore according to the requirement, tool going to chose is Coded UI, because it supports both.
 
-### b). If Browser Based
+#### 4.3.2. If Browser Based
 
 If you are working on a web application, you should outline that on how many browsers you want to test this application. Let's say user wants to execute his/ her test cases on Firefox, Chrome and IE. Then he/ she should  chose selenium for their web application because it supports all these browsers. Do make sure that the tool you are going to choose should support both older and newer versions of your required browsers.
 
-### c). If Mobile Based
+#### 4.3.3. If Mobile Based
 
 If you are working on Mobile applications, you should know that on which mobile operating systems you have to run your test cases. If your application runs on both android and IOS, your tool should support that. Selenium has separate drivers to run scripts on Android, IOS, Windows Phone and BlackBerry. You can also use a separate tool for each of the Mobile OS. There is Robotium for android, Appium for both IOS and android and CodedUI for Windows phone apps. Again, this comes to the debate of open source vs. commercial. As you can see there are separate 	open source tools to test web based, mobile based and desktop based applications. But if you go for a commercial tool like Test complete, Ranorex or Test Studio, they can test all three types (Mobile, Desktop and Browser Based Applications). So in case of commercial tool, you need to learn only one 	tool to test web, desktop and mobile applications.
 
-### D. Does the tool support the technologies and third party controls used in your application?
+### 4.4. Does the tool support the technologies and third party controls used in your application?
 
 This is a very important aspect while selecting the tool. You should know firsthand that what technologies are being used in your application. Consult your developers and write these down. If they are using HTML 5 or Silverlight in web applications, beware, there are not many automation tools to support them. If the tool claims support for these technologies, download the trial version of that tool and try to identify different objects in your application. If the tool fails to identify them, then their claim is false. That activity will save you from the afterwards misery.
 
@@ -108,7 +109,7 @@ Y = Supported, N =Not Supported, U = Unknown
 
 
 
-E.	How many languages the tool supports? Do you have skilled resources for these languages?
+### 4.5. How many languages the tool supports? Do you have skilled resources for these languages?
 	Learning the tool is one aspect. Learning the language is another aspect. If you have resources that 	have expertise in Java, and your tool does not support Java, the time to learn the new language will 	be added to your automation effort.
 	Another aspect is that if your product is built on Java, you must have a team of developers that are 	experts in Java. These developers can also help the automation team in terms of Language related 	issues. Selecting the tool which offers a language which is familiar to your resources is important and 	it will help you to minimize the learning curve for your resources.
 	The selenium WebDriver offers writing scripts in multiple languages such as C#, Java, Python, Ruby 	and in JavaScript. TestComplete also offers writing script in multiple scripting languages such as 	VBScript, JScript, DelphiScript, C++Script and C# Script.
