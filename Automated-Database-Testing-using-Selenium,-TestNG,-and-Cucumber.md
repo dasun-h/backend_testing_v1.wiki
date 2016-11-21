@@ -263,7 +263,7 @@
 
 <h4><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;">Full Structure of the Framework</span></h4>
 
-<p>![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Full%20Structure%20of%20the%20Framework.jpg)</p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Full%20Structure%20of%20the%20Framework.jpg)
 
 <p>&nbsp;</p>
 
