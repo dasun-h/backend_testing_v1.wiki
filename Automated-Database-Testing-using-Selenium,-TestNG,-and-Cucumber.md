@@ -287,43 +287,43 @@
 
 <h4><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;">Database Framework Resources Structure - Place where all the actions (Page and panel object related methods), data and elements defined</span></h4>
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15980/DB-Proj-Structure-Shared-resources.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Database%20Framework%20Resources%20Structure%20-%20Place%20where%20all%20the%20actions%20(Page%20and%20panel%20object%20related%20methods)%2C%20data%20and%20elements%20defined.jpg)
 
 <p>&nbsp;</p>
 
 <h4><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;">Database Framework Actions - Place where all the Page and panel object related methods defined</span></h4>
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15984/DB-Proj-Structure-Shared-resources-actions.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Database%20Framework%20Actions%20-%20Place%20where%20all%20the%20Page%20and%20panel%20object%20related%20methods%20defined.jpg)
 
 <p>&nbsp;</p>
 
 <h4><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;">Database Framework Data - Place where all the Test Data defined</span></h4>
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15985/DB-Proj-Structure-Shared-resources-data.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Database%20Framework%20Data%20-%20Place%20where%20all%20the%20Test%20Data%20defined.jpg)
 
 <p>&nbsp;</p>
 
 <h4><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;">Database Framework Elements - Place where all the page and panel related elements are defined in json format</span></h4>
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15986/DB-Proj-Structure-Shared-resources-elements.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Database%20Framework%20Elements%20-%20Place%20where%20all%20the%20page%20and%20panel%20related%20elements%20are%20defined%20in%20json%20format.jpg)
 
 <p>&nbsp;</p>
 
 <h4><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;">Database Framework Steps - Place where all the step definitions are defined</span></h4>
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15987/DB-Proj-Structure-Shared-steps.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Database%20Framework%20Steps%20-%20Place%20where%20all%20the%20step%20definitions%20are%20defined.jpg)
 
 <p>&nbsp;</p>
 
 <h4><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;">Database Framework Utils Structure - Place where all the common methods and scenario execution related configurations (hooks) are defined</span></h4>
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15988/DB-Proj-Structure-Shared-utils.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Database%20Framework%20Utils%20Structure%20-%20Place%20where%20all%20the%20common%20methods%20and%20scenario%20execution%20related%20configurations%20(hooks)%20are%20defined.jpg)
 
 <p>&nbsp;</p>
 
 <h4><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;">Database Framework Database Structure - Place where all the database related utilities and configurations are defined </span></h4>
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15989/DB-Proj-Structure-Shared-utils-db.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Database%20Framework%20Database%20Structure%20-%20Place%20where%20all%20the%20database%20related%20utilities%20and%20configurations%20are%20defined.jpg)
 
 <p>&nbsp;</p>
 
