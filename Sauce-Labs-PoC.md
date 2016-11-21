@@ -85,7 +85,6 @@ Let's try out by implementing a sauce labs to an existing java project (selenium
 
 ## Define a public static variable
 
-***
 public static boolean useSaucelabs;
 
 Here it will be true if executing through sauce labs. It will Checks for a valid sauce labs URL in "saucelabs" env variable
@@ -94,7 +93,6 @@ Here it will be true if executing through sauce labs. It will Checks for a valid
 
 ## After that implement the Sauce Labs URL being used
 
-***
 public static String sauceUrl = "http://ztaf:39f182ee-8618-4ef7-965e-b5679b788fe2@ondemand.saucelabs.com:80/wd/hub";
 
 ***
@@ -115,7 +113,6 @@ Go to your user settings section in your sauce labs account and retrieve your ac
 
 ## Setting up browser desired capabilities
 
-***
 private static DesiredCapabilities initCapabilities() {
     switch (MainRunner.browser) {
         case "chrome":
@@ -133,7 +130,6 @@ private static DesiredCapabilities initCapabilities() {
 
 ## Initialize the WebDriver
 
-***
 private static WebDriver initDriver(DesiredCapabilities capabilities) {
 	if (capabilities == null)
     	    capabilities = initCapabilities();
@@ -147,7 +143,6 @@ private static WebDriver initDriver(DesiredCapabilities capabilities) {
 
 ## Initializing the sauce labs
 
-***
 private static WebDriver initSauceLabs(DesiredCapabilities capabilities) {
     try {
         // remove quoted chars
@@ -176,7 +171,6 @@ private static WebDriver initSauceLabs(DesiredCapabilities capabilities) {
 
 ## Retrieve environment variables pass during the tests execution
 
-***
 public static void main(String[] argv) throws Throwable {
 
 // use specified OS
@@ -208,5 +202,6 @@ A theoretical comparison of Current Setup Vs sauce labs setup.
 
 ![conclusion](https://github.com/dasun-h/backend_testing_v1/blob/master/target/conclusion.jpg)
 
-FAQs:
+
+## FAQs:
 N/A
