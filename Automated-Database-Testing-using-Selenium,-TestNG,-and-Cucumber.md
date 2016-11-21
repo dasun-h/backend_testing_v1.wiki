@@ -624,15 +624,15 @@
 
 <h3><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;"><u>Database Framework Setup instructions</u></span></h3>
 
-<p><img alt="" height="" src="https://github.com/dasun-h/backend_testing_v1/blob/master/target/Full%20Structure%20of%20the%20Framework.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Database%20Framework%20Setup%20instructions.jpg)
 
 <h3><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;"><u>Create a Repository in github to maintain your db-framework code</u></span></h3>
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15929/2016-08-18_095128.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Create%20a%20Repository%20in%20github%20to%20maintain%20your%20db-framework%20code-1.jpg)
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15930/2016-08-18_095152.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Create%20a%20Repository%20in%20github%20to%20maintain%20your%20db-framework%20code-2.jpg)
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15931/2016-08-18_095206.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Create%20a%20Repository%20in%20github%20to%20maintain%20your%20db-framework%20code-3.jpg)
 
 <h3><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;"><u>Import another github repository to your repository:</u></span></h3>
 
