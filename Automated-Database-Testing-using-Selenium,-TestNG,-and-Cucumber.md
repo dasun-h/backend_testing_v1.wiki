@@ -269,19 +269,19 @@
 
 <h4><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;">Core Database Framework Structure</span></h4>
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15978/DB-Proj-Structure-CorePart.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Core%20Database%20Framework%20Structure.jpg)
 
 <p>&nbsp;</p>
 
 <h4><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;">Database Framework Project Structure - Place where all the feature files are located</span></h4>
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15979/DB-Proj-Structure-FF.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Database%20Framework%20Project%20Structure%20-%20Place%20where%20all%20the%20feature%20files%20are%20located.jpg)
 
 <p>&nbsp;</p>
 
 <h4><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;">Database Framework Shared Structure - Place where all the resources, step definitions and utility files located</span></h4>
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15982/DB-Proj-Structure-Shared.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Database%20Framework%20Shared%20Structure%20-%20Place%20where%20all%20the%20resources%2C%20step%20definitions%20and%20utility%20files%20located.jpg)
 
 <p>&nbsp;</p>
 
