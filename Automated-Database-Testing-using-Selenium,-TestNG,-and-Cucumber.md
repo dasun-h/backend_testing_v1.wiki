@@ -1,7 +1,5 @@
 <p><strong><span style="color: rgb(0, 100, 0);">Maintained By:</span>&nbsp;</strong>Dasun Hettiarachchi</p>
 
-<h1 style="text-align: center;"><u>Automated Database Testing using Selenium, TestNG, and Cucumber</u></h1>
-
 <p>&nbsp;</p>
 
 <h2 style="margin-top: 10px; font-family: &quot;Droid Sans&quot;, Helvetica, arial, serif; line-height: 1.1em; color: rgb(52, 52, 52); text-rendering: optimizeLegibility; font-size: 30.6px; background-color: rgb(255, 255, 255);">What is Selenium?</h2>
