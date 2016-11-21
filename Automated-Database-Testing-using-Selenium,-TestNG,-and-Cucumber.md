@@ -1,7 +1,5 @@
 <p><strong><span style="color: rgb(0, 100, 0);">Maintained By:</span>&nbsp;</strong>Dasun Hettiarachchi</p>
 
-<p>&nbsp;</p>
-
 <h2 style="margin-top: 10px; font-family: &quot;Droid Sans&quot;, Helvetica, arial, serif; line-height: 1.1em; color: rgb(52, 52, 52); text-rendering: optimizeLegibility; font-size: 30.6px; background-color: rgb(255, 255, 255);">What is Selenium?</h2>
 
 <p style="margin: 0px 0px 15px; color: rgb(52, 52, 52); font-family: &quot;Droid Sans&quot;; font-size: 17px; line-height: 24px; background-color: rgb(255, 255, 255);"><span style="color: rgb(102, 102, 102); font-family: HelveticaNeue-Light, HelvLightIBM, Arial, sans-serif; font-size: 17px; line-height: 26px; background-color: rgb(255, 255, 255);">Selenium is a free (open source) automated testing suite for web applications across different browsers and platforms.&nbsp;It is quite similar to HP Quick Test Pro (QTP) only that Selenium focuses on automating web-based applications. selenium is not just a single tool but a suite of software&#39;s, each catering to different testing needs of an organization.&nbsp;<strong>It has four components.</strong></span></p>
