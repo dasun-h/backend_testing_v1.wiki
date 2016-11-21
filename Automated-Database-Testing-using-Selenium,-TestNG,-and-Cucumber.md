@@ -642,37 +642,40 @@
 
 <h3><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;"><u>Configure your local github repository</u></span></h3>
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15934/2016-08-18_101112.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Configure%20your%20local%20github%20repository.jpg)
 
 <h3><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;"><u>Configure your IntelIiJ IDEA to synchronize with github</u></span></h3>
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15935/2016-08-18_101414.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Configure%20your%20IntelIiJ%20IDEA%20to%20synchronize%20with%20github.jpg)
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15936/2016-08-18_102615.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Configure%20your%20IntelIiJ%20IDEA%20to%20synchronize%20with%20github-2.jpg)
 
 <h3><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;"><u>Configure your IntelIiJ IDEA to synchronize with maven local repository</u></span></h3>
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15937/2016-08-18_102850.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Configure%20your%20IntelIiJ%20IDEA%20to%20synchronize%20with%20maven%20local%20repository.jpg)
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15938/2016-08-18_102908.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Configure%20your%20IntelIiJ%20IDEA%20to%20synchronize%20with%20maven%20local%20repository-2.jpg)
 
 <h3><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;"><u>Create a Maven Project to build your artifacts:</u></span></h3>
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15939/2016-08-18_103134.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Create%20a%20Maven%20Project%20to%20build%20your%20artifacts.jpg)
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15940/2016-08-18_103211.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Create%20a%20Maven%20Project%20to%20build%20your%20artifacts-2.jpg)
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15941/2016-08-18_103232.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Create%20a%20Maven%20Project%20to%20build%20your%20artifacts-3.jpg)
 
 <h3><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;"><u>Configure Jenkins to Run your project from Github</u></span></h3>
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15943/2016-08-18_103738.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Configure%20Jenkins%20to%20Run%20your%20project%20from%20Github.jpg)
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15942/2016-08-18_103752.jpg" width="" /></p>
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15944/2016-08-18_103859.jpg" width="" /></p>
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Configure%20Jenkins%20to%20Run%20your%20project%20from%20Github-2.jpg)
 
-<p><img alt="" height="" src="https://track.zone24x7.lk/attachments/download/15945/2016-08-18_103924.jpg" width="" /></p>
+
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Configure%20Jenkins%20to%20Run%20your%20project%20from%20Github-3.jpg)
+
+
+![db](https://github.com/dasun-h/backend_testing_v1/blob/master/target/Configure%20Jenkins%20to%20Run%20your%20project%20from%20Github-4.jpg)
 
 <h3><span style="color: rgb(85, 85, 85); font-family: &quot;Trebuchet MS&quot;, Verdana, sans-serif; font-size: 13px;"><u>Need to Install below mentioned plugins</u></span></h3>
 
