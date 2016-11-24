@@ -131,7 +131,8 @@ private static DesiredCapabilities initCapabilities() {
 ## Initialize the WebDriver
 
 private static WebDriver initDriver(DesiredCapabilities capabilities) {
-	if (capabilities == null)
+	
+        if (capabilities == null)
     	    capabilities = initCapabilities();
 
 	if (useSaucelabs)
@@ -144,6 +145,7 @@ private static WebDriver initDriver(DesiredCapabilities capabilities) {
 ## Initializing the sauce labs
 
 private static WebDriver initSauceLabs(DesiredCapabilities capabilities) {
+    
     try {
         // remove quoted chars
         remoteOS = remoteOS.replace("\"", "");
