@@ -114,6 +114,7 @@ Go to your user settings section in your sauce labs account and retrieve your ac
 ## Setting up browser desired capabilities
 
 private static DesiredCapabilities initCapabilities() {
+    
     switch (MainRunner.browser) {
         case "chrome":
             DesiredCapabilities capabilities = DesiredCapabilities.chrome();
